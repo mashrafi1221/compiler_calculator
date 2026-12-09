@@ -1,0 +1,6 @@
+{
+  "name": "Lex & Yacc Calculator",
+  "description": "A simple interactive arithmetic calculator and compiler pipeline simulator demonstrating Lex (calc.l) tokenization and Yacc (calc.y) parsing.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
